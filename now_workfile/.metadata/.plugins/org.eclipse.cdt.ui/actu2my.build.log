@@ -1,0 +1,41 @@
+14:09:09 **** Build of configuration Debug for project actu2my ****
+make all 
+'Building file: ../src/actuator.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/actuator.o" -ID:/veliog_project_num1_minceol/basys_rainsensor_test_0630/actu2_wrapper/export/actu2_wrapper/sw/actu2_wrapper/standalone_microblaze_0/bspinclude/include -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/actuator.d" -MT"src/actuator.o" -o "src/actuator.o" "../src/actuator.c"
+'Finished building: ../src/actuator.c'
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -ID:/veliog_project_num1_minceol/basys_rainsensor_test_0630/actu2_wrapper/export/actu2_wrapper/sw/actu2_wrapper/standalone_microblaze_0/bspinclude/include -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+'Finished building: ../src/helloworld.c'
+' '
+'Building file: ../src/platform.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/platform.o" -ID:/veliog_project_num1_minceol/basys_rainsensor_test_0630/actu2_wrapper/export/actu2_wrapper/sw/actu2_wrapper/standalone_microblaze_0/bspinclude/include -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/platform.d" -MT"src/platform.o" -o "src/platform.o" "../src/platform.c"
+'Finished building: ../src/platform.c'
+' '
+'Building file: ../src/protocol.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/protocol.o" -ID:/veliog_project_num1_minceol/basys_rainsensor_test_0630/actu2_wrapper/export/actu2_wrapper/sw/actu2_wrapper/standalone_microblaze_0/bspinclude/include -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/protocol.d" -MT"src/protocol.o" -o "src/protocol.o" "../src/protocol.c"
+'Finished building: ../src/protocol.c'
+' '
+'Building file: ../src/rain_sensor.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/rain_sensor.o" -ID:/veliog_project_num1_minceol/basys_rainsensor_test_0630/actu2_wrapper/export/actu2_wrapper/sw/actu2_wrapper/standalone_microblaze_0/bspinclude/include -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/rain_sensor.d" -MT"src/rain_sensor.o" -o "src/rain_sensor.o" "../src/rain_sensor.c"
+'Finished building: ../src/rain_sensor.c'
+' '
+'Building target: actu2my.elf'
+'Invoking: MicroBlaze gcc linker'
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -LD:/veliog_project_num1_minceol/basys_rainsensor_test_0630/actu2_wrapper/export/actu2_wrapper/sw/actu2_wrapper/standalone_microblaze_0/bsplib/lib -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "actu2my.elf"  ./src/actuator.o ./src/helloworld.o ./src/platform.o ./src/protocol.o ./src/rain_sensor.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: actu2my.elf'
+' '
+'Invoking: MicroBlaze Print Size'
+mb-size actu2my.elf  |tee "actu2my.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  10800	    324	   3356	  14480	   3890	actu2my.elf
+'Finished building: actu2my.elf.size'
+' '
+
+14:09:10 Build Finished (took 1s.235ms)
+

@@ -1,0 +1,23 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Wed Jul  1 13:02:16 2026
+# Process ID: 3596
+# Current directory: D:/veliog_project_num1_minceol/project_0701_logictest
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent17420 D:\veliog_project_num1_minceol\project_0701_logictest\project_0701_logictest.xpr
+# Log file: D:/veliog_project_num1_minceol/project_0701_logictest/vivado.log
+# Journal file: D:/veliog_project_num1_minceol/project_0701_logictest\vivado.jou
+# Running On: SmST14, OS: Windows, CPU Frequency: 2611 MHz, CPU Physical cores: 14, Host memory: 34116 MB
+#-----------------------------------------------------------
+start_gui
+open_project D:/veliog_project_num1_minceol/project_0701_logictest/project_0701_logictest.xpr
+update_compile_order -fileset sources_1
+open_bd_design {D:/veliog_project_num1_minceol/project_0701_logictest/project_0701_logictest.srcs/sources_1/bd/actu2/actu2.bd}
+open_bd_design {D:/veliog_project_num1_minceol/project_0701_logictest/project_0701_logictest.srcs/sources_1/bd/actu2/actu2.bd}
+make_wrapper -files [get_files D:/veliog_project_num1_minceol/project_0701_logictest/project_0701_logictest.srcs/sources_1/bd/actu2/actu2.bd] -top
+add_files -norecurse d:/veliog_project_num1_minceol/project_0701_logictest/project_0701_logictest.gen/sources_1/bd/actu2/hdl/actu2_wrapper.v
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1

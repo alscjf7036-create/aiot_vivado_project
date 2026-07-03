@@ -1,0 +1,32 @@
+11:49:23 DEBUG : Logs will be stored at 'D:/_veilog/vi06292/actu2my/IDE.log'.
+11:49:25 INFO  : Launching XSCT server: xsct.bat -n  -interactive D:\_veilog\vi06292\actu2my\temp_xsdb_launch_script.tcl
+11:49:25 INFO  : Registering command handlers for Vitis TCF services
+11:49:26 INFO  : Platform repository initialization has completed.
+11:49:27 INFO  : XSCT server has started successfully.
+11:49:27 INFO  : plnx-install-location is set to ''
+11:49:27 INFO  : Successfully done setting XSCT server connection channel  
+11:49:27 INFO  : Successfully done setting workspace for the tool. 
+11:49:27 INFO  : Successfully done query RDI_DATADIR 
+11:56:41 DEBUG : Logs will be stored at 'D:/_veilog/vi06292/actu2my/IDE.log'.
+11:56:42 INFO  : Launching XSCT server: xsct.bat -n  -interactive D:\_veilog\vi06292\actu2my\temp_xsdb_launch_script.tcl
+11:56:43 INFO  : Registering command handlers for Vitis TCF services
+11:56:43 INFO  : Platform repository initialization has completed.
+11:56:45 INFO  : XSCT server has started successfully.
+11:56:45 INFO  : Successfully done setting XSCT server connection channel  
+11:56:45 INFO  : plnx-install-location is set to ''
+11:56:45 INFO  : Successfully done setting workspace for the tool. 
+11:56:45 INFO  : Successfully done query RDI_DATADIR 
+12:00:14 INFO  : Result from executing command 'getProjects': actu2_wrapper
+12:00:14 INFO  : Result from executing command 'getPlatforms': xilinx_vck190_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_vck190_base_202220_1/xilinx_vck190_base_202220_1.xpfm;xilinx_vck190_base_dfx_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_vck190_base_dfx_202220_1/xilinx_vck190_base_dfx_202220_1.xpfm;xilinx_vmk180_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_vmk180_base_202220_1/xilinx_vmk180_base_202220_1.xpfm;xilinx_zcu102_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_zcu102_base_202220_1/xilinx_zcu102_base_202220_1.xpfm;xilinx_zcu102_base_dfx_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_zcu102_base_dfx_202220_1/xilinx_zcu102_base_dfx_202220_1.xpfm;xilinx_zcu104_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_zcu104_base_202220_1/xilinx_zcu104_base_202220_1.xpfm
+12:00:15 WARN  : An unexpected exception occurred in the module 'platform project logging'
+12:00:16 INFO  : Platform 'actu2_wrapper' is added to custom repositories.
+12:00:17 INFO  : Platform 'actu2_wrapper' is added to custom repositories.
+12:05:01 INFO  : Result from executing command 'getProjects': actu2_wrapper
+12:05:01 INFO  : Result from executing command 'getPlatforms': xilinx_vck190_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_vck190_base_202220_1/xilinx_vck190_base_202220_1.xpfm;xilinx_vck190_base_dfx_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_vck190_base_dfx_202220_1/xilinx_vck190_base_dfx_202220_1.xpfm;xilinx_vmk180_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_vmk180_base_202220_1/xilinx_vmk180_base_202220_1.xpfm;xilinx_zcu102_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_zcu102_base_202220_1/xilinx_zcu102_base_202220_1.xpfm;xilinx_zcu102_base_dfx_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_zcu102_base_dfx_202220_1/xilinx_zcu102_base_dfx_202220_1.xpfm;xilinx_zcu104_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_zcu104_base_202220_1/xilinx_zcu104_base_202220_1.xpfm
+12:05:02 INFO  : Checking for BSP changes to sync application flags for project 'esp_basys_uart_test'...
+12:05:41 INFO  : Bit file 'D:/_veilog/vi06292/actu2my/_ide/bitstream/download.bit' is generated.
+12:05:44 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+12:10:55 INFO  : Bit file 'D:/_veilog/vi06292/actu2my/_ide/bitstream/download.bit' is generated.
+12:10:55 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+12:10:55 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B79DAAA" && level==0 && jtag_device_ctx=="jsn-Basys3-210183B79DAAA-0362d093-0"}' command is executed.
+12:10:56 INFO  : Device configured successfully with "D:/_veilog/vi06292/actu2my/_ide/bitstream/download.bit"

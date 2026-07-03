@@ -1,0 +1,17 @@
+// actuator.c — 핀 제어 전부 삭제, 상태 읽기만
+#include "actuator.h"
+#include "xparameters.h"
+
+static XGpio gpio_state;   // axi_gpio_1 (FSM state_out)
+
+int actuator_init(void) {
+    // axi_gpio_1의 DEVICE_ID — xparameters.h에서 확인 필요
+    int st = XGpio_Initialize(&gpio_state, XPAR_AXI_GPIO_1_DEVICE_ID);
+    if (st != XST_SUCCESS) return st;
+    XGpio_SetDataDirection(&gpio_state, 1, 0x3);  // 채널1, 2비트 입력
+    return XST_SUCCESS;
+}
+
+u8 actuator_get_state(void) {
+    return (u8)(XGpio_DiscreteRead(&gpio_state, 1) & 0x3);
+}

@@ -1,0 +1,9 @@
+timestamp=[2026-06-30 11:49:24], mode=WORKBENCH_START, duration=0:00:03.239, duration_ms=3239, data={}
+timestamp=[2026-06-30 11:49:25], mode=WORKBENCH_UI_INIT, duration=0:00:00.229, duration_ms=229, data={editors_count=0, platform_editors_count=0, projects_count=0, platform_projects_count=0, active_platform_editor=false, projects=}
+timestamp=[2026-06-30 11:49:26], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.661, duration_ms=661, data={}
+timestamp=[2026-06-30 11:56:42], mode=WORKBENCH_START, duration=0:00:03.219, duration_ms=3219, data={}
+timestamp=[2026-06-30 11:56:42], mode=WORKBENCH_UI_INIT, duration=0:00:00.315, duration_ms=315, data={editors_count=0, platform_editors_count=0, projects_count=1, platform_projects_count=0, active_platform_editor=false, projects=RemoteSystemsTempFiles}
+timestamp=[2026-06-30 11:56:43], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.645, duration_ms=645, data={}
+timestamp=[2026-06-30 12:00:17], mode=APP_CREATION, duration=0:00:03.367, duration_ms=3367, data={name=esp_basys_uart_test, project_type=sdk, os=standalone, processor=microblaze, runtime=cpp, platform=actu2_wrapper, application_type=application}
+timestamp=[2026-06-30 12:05:02], mode=PLATFORM_GENERATION, duration=0:00:03.017, duration_ms=3017, data={name=actu2_wrapper}
+timestamp=[2026-06-30 12:05:03], mode=BUILD, duration=0:00:01.100, duration_ms=1100, data={name=esp_basys_uart_test, configuration=Debug, clean_build=false}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="esp_basys_uart_test_system-bitFile" value="D:\_veilog\vi06292\actu2my\_ide\bitstream\actu2_wrapper.bit"/>
+	<item key="esp_basys_uart_test_system-bmmFile" value="D:\_veilog\vi06292\actu2my\_ide\bitstream\actu2_wrapper.mmi"/>
+	<item key="esp_basys_uart_test_system-target" value="Local"/>
+	<item key="esp_basys_uart_test_system-device" value="Auto Detect"/>
+	<item key="esp_basys_uart_test_system-partial_bit" value="false"/>
+	<item key="esp_basys_uart_test_system-skip_rev_check" value="false"/>
+	<item key="programfpga.sdxproject" value="esp_basys_uart_test_system"/>
+	<item key="esp_basys_uart_test_system-microblaze_0-initElf" value="D:\_veilog\vi06292\actu2my\Debug\actu2my.elf"/>
+	<item key="devices_info_Local" value="{&quot;cables&quot;:[{&quot;name&quot;:&quot;Digilent Basys3 210183B79DAAA&quot;,&quot;indexContextMap&quot;:{&quot;2&quot;:&quot;jsn-Basys3-210183B79DAAA-0362d093-0&quot;}}]}"/>
+</section>

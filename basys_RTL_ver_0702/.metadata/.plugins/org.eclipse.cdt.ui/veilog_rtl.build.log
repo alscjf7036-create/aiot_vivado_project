@@ -1,0 +1,41 @@
+16:03:23 **** Build of configuration Debug for project veilog_rtl ****
+make all 
+'Building file: ../src/actuator.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/actuator.o" -ID:/veliog_project_num1_minceol/basys_RTL_ver_0702/basys_RTL_ver_wrapper/export/basys_RTL_ver_wrapper/sw/basys_RTL_ver_wrapper/standalone_microblaze_0/bspinclude/include -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/actuator.d" -MT"src/actuator.o" -o "src/actuator.o" "../src/actuator.c"
+'Finished building: ../src/actuator.c'
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -ID:/veliog_project_num1_minceol/basys_RTL_ver_0702/basys_RTL_ver_wrapper/export/basys_RTL_ver_wrapper/sw/basys_RTL_ver_wrapper/standalone_microblaze_0/bspinclude/include -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+'Finished building: ../src/helloworld.c'
+' '
+'Building file: ../src/platform.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/platform.o" -ID:/veliog_project_num1_minceol/basys_RTL_ver_0702/basys_RTL_ver_wrapper/export/basys_RTL_ver_wrapper/sw/basys_RTL_ver_wrapper/standalone_microblaze_0/bspinclude/include -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/platform.d" -MT"src/platform.o" -o "src/platform.o" "../src/platform.c"
+'Finished building: ../src/platform.c'
+' '
+'Building file: ../src/protocol.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/protocol.o" -ID:/veliog_project_num1_minceol/basys_RTL_ver_0702/basys_RTL_ver_wrapper/export/basys_RTL_ver_wrapper/sw/basys_RTL_ver_wrapper/standalone_microblaze_0/bspinclude/include -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/protocol.d" -MT"src/protocol.o" -o "src/protocol.o" "../src/protocol.c"
+'Finished building: ../src/protocol.c'
+' '
+'Building file: ../src/rain_sensor.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/rain_sensor.o" -ID:/veliog_project_num1_minceol/basys_RTL_ver_0702/basys_RTL_ver_wrapper/export/basys_RTL_ver_wrapper/sw/basys_RTL_ver_wrapper/standalone_microblaze_0/bspinclude/include -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/rain_sensor.d" -MT"src/rain_sensor.o" -o "src/rain_sensor.o" "../src/rain_sensor.c"
+'Finished building: ../src/rain_sensor.c'
+' '
+'Building target: veilog_rtl.elf'
+'Invoking: MicroBlaze gcc linker'
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -LD:/veliog_project_num1_minceol/basys_RTL_ver_0702/basys_RTL_ver_wrapper/export/basys_RTL_ver_wrapper/sw/basys_RTL_ver_wrapper/standalone_microblaze_0/bsplib/lib -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "veilog_rtl.elf"  ./src/actuator.o ./src/helloworld.o ./src/platform.o ./src/protocol.o ./src/rain_sensor.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: veilog_rtl.elf'
+' '
+'Invoking: MicroBlaze Print Size'
+mb-size veilog_rtl.elf  |tee "veilog_rtl.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  10968	    340	   3372	  14680	   3958	veilog_rtl.elf
+'Finished building: veilog_rtl.elf.size'
+' '
+
+16:03:24 Build Finished (took 1s.105ms)
+

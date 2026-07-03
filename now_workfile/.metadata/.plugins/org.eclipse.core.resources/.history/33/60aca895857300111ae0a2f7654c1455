@@ -1,0 +1,123 @@
+//slave 없는 기본동작 코드
+/*#include "xparameters.h"
+#include "xuartlite.h"
+#include "xil_printf.h"
+#include "xgpio.h"
+
+// 장치 ID (xparameters.h에서 정의된 이름 확인 필요)
+#define UART_PC_ID    XPAR_AXI_UARTLITE_0_DEVICE_ID  // PC 연결
+#define UART_ESP_ID   XPAR_AXI_UARTLITE_1_DEVICE_ID  // ESP32 연결
+#define GPIO_ID       XPAR_AXI_GPIO_0_DEVICE_ID      // LED 제어용
+
+XUartLite UartPC;
+XUartLite UartESP;
+XGpio Gpio;
+
+int main() {
+    u8 recv_data;
+
+    // 1. 초기화
+    XUartLite_Initialize(&UartPC, UART_PC_ID);
+    XUartLite_Initialize(&UartESP, UART_ESP_ID);
+    XGpio_Initialize(&Gpio, GPIO_ID);
+
+    // LED 핀을 출력으로 설정 (Bit 0번 예시)
+    XGpio_SetDataDirection(&Gpio, 1, 0x00000000);
+
+    xil_printf("--- Basys3 UART Bridge Ready ---\r\n");
+
+    while (1) {
+        // 2. ESP32(UART1)로부터 데이터 수신 시도
+        // 1바이트를 읽을 때까지 기다리지 않고(Non-blocking), 수신된 게 있으면 읽음
+        if (XUartLite_Recv(&UartESP, &recv_data, 1) > 0) {
+
+            // PC 터미널로 수신 데이터 출력
+            xil_printf("ESP32(0) sent: 0x%02X\r\n", recv_data);
+
+            // 3. 수신값에 따른 Basys3 동작 (테스트 로직)
+            if (recv_data == 0x01) {
+                xil_printf("-> Motor Command Received!\r\n");
+                XGpio_DiscreteWrite(&Gpio, 1, 0x01); // LED 0번 ON
+            }
+            else if (recv_data == 0x02) {
+                xil_printf("-> LED Command Received!\r\n");
+                XGpio_DiscreteWrite(&Gpio, 1, 0x02); // LED 1번 ON
+            }
+        }
+    }
+
+    return 0;
+}*/
+#include "xparameters.h"
+#include "xuartlite.h"
+#include "xgpio.h"
+#include "xil_printf.h"
+
+// --- ESP32와 동일하게 맞춘 프로토콜 상수 ---
+#define MY_SLAVE_ID         0x01
+#define UART_ESP_DEVICE_ID  XPAR_AXI_UARTLITE_1_DEVICE_ID // ESP 연결 UART
+#define GPIO_DEVICE_ID      XPAR_AXI_GPIO_0_DEVICE_ID
+
+// 프레임 길이 및 인덱스 (ESP32 protocol.h와 동일)
+#define FRAME_LEN_W         7
+#define FRAME_LEN_R         6
+#define CMD_WRITE           'W'
+#define CMD_READ            'R'
+
+XUartLite UartESP;
+XGpio Gpio;
+
+// 체크섬 계산 함수 (ESP32와 100% 동일한 로직)
+uint8_t calculate_checksum(const uint8_t *buffer, uint8_t length) {
+    uint8_t sum = 0;
+    for (uint8_t i = 0; i < length; i++) sum += buffer[i];
+    return sum;
+}
+
+int main() {
+    XUartLite_Initialize(&UartESP, UART_ESP_DEVICE_ID);
+    XGpio_Initialize(&Gpio, GPIO_DEVICE_ID);
+    XGpio_SetDataDirection(&Gpio, 1, 0x00000000); // 1번 채널 출력 설정
+
+    uint8_t rx_buf[16];
+    int idx = 0;
+    uint8_t byte;
+
+    xil_printf("--- Basys3 Slave Initialized ---\r\n");
+
+    while (1) {
+        // 1바이트씩 수신
+        if (XUartLite_Recv(&UartESP, &byte, 1) > 0) {
+
+            if (byte == '$') { idx = 0; } // 프레임 시작
+
+            rx_buf[idx++] = byte;
+
+            // 프레임 종료 문자 수신 시 파싱
+            if (byte == '\n') {
+                if (idx >= FRAME_LEN_R && rx_buf[1] == MY_SLAVE_ID) {
+                    uint8_t cmd = rx_buf[2];
+                    uint8_t addr = rx_buf[3];
+                    uint8_t chk_len = (cmd == CMD_WRITE) ? 4 : 3;
+
+                    // 체크섬 검증
+                    if (rx_buf[chk_len + 1] == calculate_checksum(&rx_buf[1], chk_len)) {
+
+                        xil_printf("Cmd:%c, Addr:0x%02X\r\n", cmd, addr);
+
+                        if (cmd == CMD_WRITE) {
+                            uint8_t data = rx_buf[4];
+                            // 실제 모터/LED 제어 로직
+                            XGpio_DiscreteWrite(&Gpio, 1, data);
+                            xil_printf("Action: Set 0x%02X to Addr 0x%02X\r\n", data, addr);
+                        }
+                    } else {
+                        xil_printf("Checksum Error!\r\n");
+                    }
+                }
+                idx = 0; // 초기화
+            }
+        }
+    }
+    return 0;
+}

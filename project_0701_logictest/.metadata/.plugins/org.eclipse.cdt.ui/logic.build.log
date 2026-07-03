@@ -1,0 +1,7 @@
+12:45:14 **** Clean-only build of configuration Debug for project logic ****
+make clean 
+rm -rf  ./src/actuator.o ./src/helloworld.o ./src/platform.o ./src/protocol.o ./src/rain_sensor.o  ./src/actuator.d ./src/helloworld.d ./src/platform.d ./src/protocol.d ./src/rain_sensor.d  logic.elf.size  logic.elf
+' '
+
+12:45:14 Build Finished (took 85ms)
+

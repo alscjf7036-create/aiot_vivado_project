@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="ASCII"?>
+<systemproject:SystemProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" xmlns:systemproject="http://www.xilinx.com/systemproject" name="veilog_rtl_system" platform="D:/veliog_project_num1_minceol/basys_RTL_ver_0702/basys_RTL_ver_wrapper/export/basys_RTL_ver_wrapper/basys_RTL_ver_wrapper.xpfm" platformUID="xilinx:basys3::0.0(custom)" sysConfig="basys_RTL_ver_wrapper" runtime="cpp" rootFSLocation="" linuxImage="" sysroot="">
+  <configuration name="Debug" id="com.xilinx.sdx.system.managedbuilder.debugConfiguration.548985049">
+    <configBuildOptions xsi:type="systemproject:SystemOptions">
+      <applications name="veilog_rtl" domainName="standalone_microblaze_0" domainPrettyName="standalone_microblaze_0" appBuildConfig="Debug"/>
+      <options xsi:type="sdkproject:SdkOptions" generateSdCard="true"/>
+    </configBuildOptions>
+  </configuration>
+  <configuration name="Release" id="com.xilinx.sdx.system.managedbuilder.releaseConfiguration.1161689776">
+    <configBuildOptions xsi:type="systemproject:SystemOptions">
+      <applications name="veilog_rtl" domainName="standalone_microblaze_0" domainPrettyName="standalone_microblaze_0" appBuildConfig="Release"/>
+      <options xsi:type="sdkproject:SdkOptions" generateSdCard="true"/>
+    </configBuildOptions>
+  </configuration>
+</systemproject:SystemProject>

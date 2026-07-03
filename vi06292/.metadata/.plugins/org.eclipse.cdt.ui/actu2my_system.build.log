@@ -1,0 +1,6 @@
+16:12:20 **** Incremental Build of configuration Debug for project actu2my_system ****
+make all 
+Skipping SD card image generation. Reason: "The system project only has applications for microblaze processors."
+
+16:12:20 Build Finished (took 135ms)
+

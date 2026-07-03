@@ -1,0 +1,375 @@
+
+*** Running vivado
+    with args -log actu2_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source actu2_wrapper.tcl
+
+
+
+****** Vivado v2022.2 (64-bit)
+  **** SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+  **** IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source actu2_wrapper.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Vivado/2022.2/data/ip'.
+Command: read_checkpoint -auto_incremental -incremental D:/Vivado/vi06292/actu2.srcs/utils_1/imports/synth_1/actu2_wrapper.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from D:/Vivado/vi06292/actu2.srcs/utils_1/imports/synth_1/actu2_wrapper.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top actu2_wrapper -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 9576
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [D:/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1367.641 ; gain = 408.602
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'actu2_wrapper' [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/hdl/actu2_wrapper.v:12]
+INFO: [Synth 8-6157] synthesizing module 'actu2' [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:12]
+INFO: [Synth 8-6157] synthesizing module 'actu2_axi_gpio_0_0' [D:/Vivado/vi06292/actu2.runs/synth_1/.Xil/Vivado-20996-SmST05/realtime/actu2_axi_gpio_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'actu2_axi_gpio_0_0' (0#1) [D:/Vivado/vi06292/actu2.runs/synth_1/.Xil/Vivado-20996-SmST05/realtime/actu2_axi_gpio_0_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'actu2_axi_uartlite_0_0' [D:/Vivado/vi06292/actu2.runs/synth_1/.Xil/Vivado-20996-SmST05/realtime/actu2_axi_uartlite_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'actu2_axi_uartlite_0_0' (0#1) [D:/Vivado/vi06292/actu2.runs/synth_1/.Xil/Vivado-20996-SmST05/realtime/actu2_axi_uartlite_0_0_stub.v:5]
+WARNING: [Synth 8-7071] port 'interrupt' of module 'actu2_axi_uartlite_0_0' is unconnected for instance 'axi_uartlite_0' [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:169]
+WARNING: [Synth 8-7023] instance 'axi_uartlite_0' of module 'actu2_axi_uartlite_0_0' has 22 connections declared, but only 21 given [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:169]
+INFO: [Synth 8-6157] synthesizing module 'actu2_axi_uartlite_1_0' [D:/Vivado/vi06292/actu2.runs/synth_1/.Xil/Vivado-20996-SmST05/realtime/actu2_axi_uartlite_1_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'actu2_axi_uartlite_1_0' (0#1) [D:/Vivado/vi06292/actu2.runs/synth_1/.Xil/Vivado-20996-SmST05/realtime/actu2_axi_uartlite_1_0_stub.v:5]
+WARNING: [Synth 8-7071] port 'interrupt' of module 'actu2_axi_uartlite_1_0' is unconnected for instance 'axi_uartlite_1' [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:191]
+WARNING: [Synth 8-7023] instance 'axi_uartlite_1' of module 'actu2_axi_uartlite_1_0' has 22 connections declared, but only 21 given [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:191]
+INFO: [Synth 8-6157] synthesizing module 'actu2_clk_wiz_1_0' [D:/Vivado/vi06292/actu2.runs/synth_1/.Xil/Vivado-20996-SmST05/realtime/actu2_clk_wiz_1_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'actu2_clk_wiz_1_0' (0#1) [D:/Vivado/vi06292/actu2.runs/synth_1/.Xil/Vivado-20996-SmST05/realtime/actu2_clk_wiz_1_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'actu2_mdm_1_0' [D:/Vivado/vi06292/actu2.runs/synth_1/.Xil/Vivado-20996-SmST05/realtime/actu2_mdm_1_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'actu2_mdm_1_0' (0#1) [D:/Vivado/vi06292/actu2.runs/synth_1/.Xil/Vivado-20996-SmST05/realtime/actu2_mdm_1_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'actu2_microblaze_0_0' [D:/Vivado/vi06292/actu2.runs/synth_1/.Xil/Vivado-20996-SmST05/realtime/actu2_microblaze_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'actu2_microblaze_0_0' (0#1) [D:/Vivado/vi06292/actu2.runs/synth_1/.Xil/Vivado-20996-SmST05/realtime/actu2_microblaze_0_0_stub.v:5]
+WARNING: [Synth 8-7071] port 'Interrupt_Ack' of module 'actu2_microblaze_0_0' is unconnected for instance 'microblaze_0' [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:231]
+WARNING: [Synth 8-7023] instance 'microblaze_0' of module 'actu2_microblaze_0_0' has 52 connections declared, but only 51 given [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:231]
+INFO: [Synth 8-6157] synthesizing module 'actu2_microblaze_0_axi_periph_0' [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:397]
+INFO: [Synth 8-6157] synthesizing module 'm00_couplers_imp_D4VIJ2' [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:975]
+INFO: [Synth 8-6155] done synthesizing module 'm00_couplers_imp_D4VIJ2' (0#1) [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:975]
+INFO: [Synth 8-6157] synthesizing module 'm01_couplers_imp_15T1JZA' [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:1107]
+INFO: [Synth 8-6155] done synthesizing module 'm01_couplers_imp_15T1JZA' (0#1) [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:1107]
+INFO: [Synth 8-6157] synthesizing module 'm02_couplers_imp_11OO3Z3' [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:1239]
+INFO: [Synth 8-6155] done synthesizing module 'm02_couplers_imp_11OO3Z3' (0#1) [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:1239]
+INFO: [Synth 8-6157] synthesizing module 's00_couplers_imp_XLYU79' [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:1605]
+INFO: [Synth 8-6155] done synthesizing module 's00_couplers_imp_XLYU79' (0#1) [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:1605]
+INFO: [Synth 8-6157] synthesizing module 'actu2_xbar_0' [D:/Vivado/vi06292/actu2.runs/synth_1/.Xil/Vivado-20996-SmST05/realtime/actu2_xbar_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'actu2_xbar_0' (0#1) [D:/Vivado/vi06292/actu2.runs/synth_1/.Xil/Vivado-20996-SmST05/realtime/actu2_xbar_0_stub.v:5]
+WARNING: [Synth 8-7071] port 'm_axi_awprot' of module 'actu2_xbar_0' is unconnected for instance 'xbar' [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:934]
+WARNING: [Synth 8-7071] port 'm_axi_arprot' of module 'actu2_xbar_0' is unconnected for instance 'xbar' [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:934]
+WARNING: [Synth 8-7023] instance 'xbar' of module 'actu2_xbar_0' has 40 connections declared, but only 38 given [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:934]
+INFO: [Synth 8-6155] done synthesizing module 'actu2_microblaze_0_axi_periph_0' (0#1) [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:397]
+INFO: [Synth 8-6157] synthesizing module 'microblaze_0_local_memory_imp_11W7K70' [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:1371]
+INFO: [Synth 8-6157] synthesizing module 'actu2_dlmb_bram_if_cntlr_0' [D:/Vivado/vi06292/actu2.runs/synth_1/.Xil/Vivado-20996-SmST05/realtime/actu2_dlmb_bram_if_cntlr_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'actu2_dlmb_bram_if_cntlr_0' (0#1) [D:/Vivado/vi06292/actu2.runs/synth_1/.Xil/Vivado-20996-SmST05/realtime/actu2_dlmb_bram_if_cntlr_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'actu2_dlmb_v10_0' [D:/Vivado/vi06292/actu2.runs/synth_1/.Xil/Vivado-20996-SmST05/realtime/actu2_dlmb_v10_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'actu2_dlmb_v10_0' (0#1) [D:/Vivado/vi06292/actu2.runs/synth_1/.Xil/Vivado-20996-SmST05/realtime/actu2_dlmb_v10_0_stub.v:5]
+WARNING: [Synth 8-7071] port 'LMB_Rst' of module 'actu2_dlmb_v10_0' is unconnected for instance 'dlmb_v10' [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:1517]
+WARNING: [Synth 8-7023] instance 'dlmb_v10' of module 'actu2_dlmb_v10_0' has 25 connections declared, but only 24 given [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:1517]
+INFO: [Synth 8-6157] synthesizing module 'actu2_ilmb_bram_if_cntlr_0' [D:/Vivado/vi06292/actu2.runs/synth_1/.Xil/Vivado-20996-SmST05/realtime/actu2_ilmb_bram_if_cntlr_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'actu2_ilmb_bram_if_cntlr_0' (0#1) [D:/Vivado/vi06292/actu2.runs/synth_1/.Xil/Vivado-20996-SmST05/realtime/actu2_ilmb_bram_if_cntlr_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'actu2_ilmb_v10_0' [D:/Vivado/vi06292/actu2.runs/synth_1/.Xil/Vivado-20996-SmST05/realtime/actu2_ilmb_v10_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'actu2_ilmb_v10_0' (0#1) [D:/Vivado/vi06292/actu2.runs/synth_1/.Xil/Vivado-20996-SmST05/realtime/actu2_ilmb_v10_0_stub.v:5]
+WARNING: [Synth 8-7071] port 'LMB_Rst' of module 'actu2_ilmb_v10_0' is unconnected for instance 'ilmb_v10' [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:1563]
+WARNING: [Synth 8-7023] instance 'ilmb_v10' of module 'actu2_ilmb_v10_0' has 25 connections declared, but only 24 given [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:1563]
+INFO: [Synth 8-6157] synthesizing module 'actu2_lmb_bram_0' [D:/Vivado/vi06292/actu2.runs/synth_1/.Xil/Vivado-20996-SmST05/realtime/actu2_lmb_bram_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'actu2_lmb_bram_0' (0#1) [D:/Vivado/vi06292/actu2.runs/synth_1/.Xil/Vivado-20996-SmST05/realtime/actu2_lmb_bram_0_stub.v:5]
+WARNING: [Synth 8-7071] port 'rsta_busy' of module 'actu2_lmb_bram_0' is unconnected for instance 'lmb_bram' [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:1588]
+WARNING: [Synth 8-7071] port 'rstb_busy' of module 'actu2_lmb_bram_0' is unconnected for instance 'lmb_bram' [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:1588]
+WARNING: [Synth 8-7023] instance 'lmb_bram' of module 'actu2_lmb_bram_0' has 16 connections declared, but only 14 given [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:1588]
+INFO: [Synth 8-6155] done synthesizing module 'microblaze_0_local_memory_imp_11W7K70' (0#1) [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:1371]
+INFO: [Synth 8-6157] synthesizing module 'actu2_rst_clk_wiz_1_100M_0' [D:/Vivado/vi06292/actu2.runs/synth_1/.Xil/Vivado-20996-SmST05/realtime/actu2_rst_clk_wiz_1_100M_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'actu2_rst_clk_wiz_1_100M_0' (0#1) [D:/Vivado/vi06292/actu2.runs/synth_1/.Xil/Vivado-20996-SmST05/realtime/actu2_rst_clk_wiz_1_100M_0_stub.v:5]
+WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'actu2_rst_clk_wiz_1_100M_0' is unconnected for instance 'rst_clk_wiz_1_100M' [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:386]
+WARNING: [Synth 8-7071] port 'interconnect_aresetn' of module 'actu2_rst_clk_wiz_1_100M_0' is unconnected for instance 'rst_clk_wiz_1_100M' [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:386]
+WARNING: [Synth 8-7023] instance 'rst_clk_wiz_1_100M' of module 'actu2_rst_clk_wiz_1_100M_0' has 10 connections declared, but only 8 given [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:386]
+INFO: [Synth 8-6155] done synthesizing module 'actu2' (0#1) [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/synth/actu2.v:12]
+INFO: [Synth 8-6155] done synthesizing module 'actu2_wrapper' (0#1) [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/hdl/actu2_wrapper.v:12]
+WARNING: [Synth 8-7129] Port M_ACLK in module s00_couplers_imp_XLYU79 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module s00_couplers_imp_XLYU79 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module s00_couplers_imp_XLYU79 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module s00_couplers_imp_XLYU79 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m02_couplers_imp_11OO3Z3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m02_couplers_imp_11OO3Z3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m02_couplers_imp_11OO3Z3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m02_couplers_imp_11OO3Z3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m01_couplers_imp_15T1JZA is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m01_couplers_imp_15T1JZA is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m01_couplers_imp_15T1JZA is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m01_couplers_imp_15T1JZA is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m00_couplers_imp_D4VIJ2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m00_couplers_imp_D4VIJ2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m00_couplers_imp_D4VIJ2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m00_couplers_imp_D4VIJ2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ACLK in module actu2_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ARESETN in module actu2_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ACLK in module actu2_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ARESETN in module actu2_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M02_ACLK in module actu2_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M02_ARESETN in module actu2_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ACLK in module actu2_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ARESETN in module actu2_microblaze_0_axi_periph_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1464.586 ; gain = 505.547
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1464.586 ; gain = 505.547
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1464.586 ; gain = 505.547
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.012 . Memory (MB): peak = 1464.586 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_axi_uartlite_0_0/actu2_axi_uartlite_0_0/actu2_axi_uartlite_1_0_in_context.xdc] for cell 'actu2_i/axi_uartlite_0'
+Finished Parsing XDC File [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_axi_uartlite_0_0/actu2_axi_uartlite_0_0/actu2_axi_uartlite_1_0_in_context.xdc] for cell 'actu2_i/axi_uartlite_0'
+Parsing XDC File [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_axi_uartlite_1_0/actu2_axi_uartlite_1_0/actu2_axi_uartlite_1_0_in_context.xdc] for cell 'actu2_i/axi_uartlite_1'
+Finished Parsing XDC File [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_axi_uartlite_1_0/actu2_axi_uartlite_1_0/actu2_axi_uartlite_1_0_in_context.xdc] for cell 'actu2_i/axi_uartlite_1'
+Parsing XDC File [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_axi_gpio_0_0/actu2_axi_gpio_0_0/actu2_axi_gpio_0_0_in_context.xdc] for cell 'actu2_i/axi_gpio_0'
+Finished Parsing XDC File [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_axi_gpio_0_0/actu2_axi_gpio_0_0/actu2_axi_gpio_0_0_in_context.xdc] for cell 'actu2_i/axi_gpio_0'
+Parsing XDC File [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_microblaze_0_0/actu2_microblaze_0_0/actu2_microblaze_0_0_in_context.xdc] for cell 'actu2_i/microblaze_0'
+Finished Parsing XDC File [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_microblaze_0_0/actu2_microblaze_0_0/actu2_microblaze_0_0_in_context.xdc] for cell 'actu2_i/microblaze_0'
+Parsing XDC File [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_dlmb_v10_0/actu2_dlmb_v10_0/actu2_dlmb_v10_0_in_context.xdc] for cell 'actu2_i/microblaze_0_local_memory/dlmb_v10'
+Finished Parsing XDC File [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_dlmb_v10_0/actu2_dlmb_v10_0/actu2_dlmb_v10_0_in_context.xdc] for cell 'actu2_i/microblaze_0_local_memory/dlmb_v10'
+Parsing XDC File [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_ilmb_v10_0/actu2_ilmb_v10_0/actu2_dlmb_v10_0_in_context.xdc] for cell 'actu2_i/microblaze_0_local_memory/ilmb_v10'
+Finished Parsing XDC File [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_ilmb_v10_0/actu2_ilmb_v10_0/actu2_dlmb_v10_0_in_context.xdc] for cell 'actu2_i/microblaze_0_local_memory/ilmb_v10'
+Parsing XDC File [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_dlmb_bram_if_cntlr_0/actu2_dlmb_bram_if_cntlr_0/actu2_dlmb_bram_if_cntlr_0_in_context.xdc] for cell 'actu2_i/microblaze_0_local_memory/dlmb_bram_if_cntlr'
+Finished Parsing XDC File [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_dlmb_bram_if_cntlr_0/actu2_dlmb_bram_if_cntlr_0/actu2_dlmb_bram_if_cntlr_0_in_context.xdc] for cell 'actu2_i/microblaze_0_local_memory/dlmb_bram_if_cntlr'
+Parsing XDC File [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_ilmb_bram_if_cntlr_0/actu2_ilmb_bram_if_cntlr_0/actu2_ilmb_bram_if_cntlr_0_in_context.xdc] for cell 'actu2_i/microblaze_0_local_memory/ilmb_bram_if_cntlr'
+Finished Parsing XDC File [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_ilmb_bram_if_cntlr_0/actu2_ilmb_bram_if_cntlr_0/actu2_ilmb_bram_if_cntlr_0_in_context.xdc] for cell 'actu2_i/microblaze_0_local_memory/ilmb_bram_if_cntlr'
+Parsing XDC File [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_lmb_bram_0/actu2_lmb_bram_0/actu2_lmb_bram_0_in_context.xdc] for cell 'actu2_i/microblaze_0_local_memory/lmb_bram'
+Finished Parsing XDC File [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_lmb_bram_0/actu2_lmb_bram_0/actu2_lmb_bram_0_in_context.xdc] for cell 'actu2_i/microblaze_0_local_memory/lmb_bram'
+Parsing XDC File [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_mdm_1_0/actu2_mdm_1_0/actu2_mdm_1_0_in_context.xdc] for cell 'actu2_i/mdm_1'
+Finished Parsing XDC File [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_mdm_1_0/actu2_mdm_1_0/actu2_mdm_1_0_in_context.xdc] for cell 'actu2_i/mdm_1'
+Parsing XDC File [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_clk_wiz_1_0/actu2_clk_wiz_1_0/actu2_clk_wiz_1_0_in_context.xdc] for cell 'actu2_i/clk_wiz_1'
+Finished Parsing XDC File [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_clk_wiz_1_0/actu2_clk_wiz_1_0/actu2_clk_wiz_1_0_in_context.xdc] for cell 'actu2_i/clk_wiz_1'
+Parsing XDC File [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_rst_clk_wiz_1_100M_0/actu2_rst_clk_wiz_1_100M_0/actu2_rst_clk_wiz_1_100M_0_in_context.xdc] for cell 'actu2_i/rst_clk_wiz_1_100M'
+Finished Parsing XDC File [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_rst_clk_wiz_1_100M_0/actu2_rst_clk_wiz_1_100M_0/actu2_rst_clk_wiz_1_100M_0_in_context.xdc] for cell 'actu2_i/rst_clk_wiz_1_100M'
+Parsing XDC File [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_xbar_0/actu2_xbar_0/actu2_xbar_0_in_context.xdc] for cell 'actu2_i/microblaze_0_axi_periph/xbar'
+Finished Parsing XDC File [d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_xbar_0/actu2_xbar_0/actu2_xbar_0_in_context.xdc] for cell 'actu2_i/microblaze_0_axi_periph/xbar'
+Parsing XDC File [D:/Vivado/vi06292/actu2.srcs/constrs_1/new/actu2.xdc]
+Finished Parsing XDC File [D:/Vivado/vi06292/actu2.srcs/constrs_1/new/actu2.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/Vivado/vi06292/actu2.srcs/constrs_1/new/actu2.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/actu2_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/actu2_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [D:/Vivado/vi06292/actu2.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [D:/Vivado/vi06292/actu2.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1481.801 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1481.801 ; gain = 0.000
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'actu2_i/microblaze_0_local_memory/lmb_bram' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [D:/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1481.859 ; gain = 522.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1481.859 ; gain = 522.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property IO_BUFFER_TYPE = NONE for sys_clock. (constraint file  d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_clk_wiz_1_0/actu2_clk_wiz_1_0/actu2_clk_wiz_1_0_in_context.xdc, line 3).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for sys_clock. (constraint file  d:/Vivado/vi06292/actu2.gen/sources_1/bd/actu2/ip/actu2_clk_wiz_1_0/actu2_clk_wiz_1_0/actu2_clk_wiz_1_0_in_context.xdc, line 4).
+Applied set_property KEEP_HIERARCHY = SOFT for actu2_i. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for actu2_i/axi_uartlite_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for actu2_i/axi_uartlite_1. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for actu2_i/axi_gpio_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for actu2_i/microblaze_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for actu2_i/microblaze_0_local_memory/dlmb_v10. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for actu2_i/microblaze_0_local_memory/ilmb_v10. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for actu2_i/microblaze_0_local_memory/dlmb_bram_if_cntlr. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for actu2_i/microblaze_0_local_memory/ilmb_bram_if_cntlr. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for actu2_i/microblaze_0_local_memory/lmb_bram. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for actu2_i/mdm_1. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for actu2_i/clk_wiz_1. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for actu2_i/rst_clk_wiz_1_100M. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for actu2_i/microblaze_0_axi_periph/xbar. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for actu2_i/microblaze_0_axi_periph. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1481.859 ; gain = 522.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1481.859 ; gain = 522.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port M00_ACLK in module actu2_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ARESETN in module actu2_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ACLK in module actu2_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ARESETN in module actu2_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M02_ACLK in module actu2_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M02_ARESETN in module actu2_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ACLK in module actu2_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ARESETN in module actu2_microblaze_0_axi_periph_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1481.859 ; gain = 522.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1481.859 ; gain = 522.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1481.859 ; gain = 522.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1481.859 ; gain = 522.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1487.094 ; gain = 528.055
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1487.094 ; gain = 528.055
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1487.094 ; gain = 528.055
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1487.094 ; gain = 528.055
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1487.094 ; gain = 528.055
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1487.094 ; gain = 528.055
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+---------------------------+----------+
+|      |BlackBox name              |Instances |
++------+---------------------------+----------+
+|1     |actu2_xbar_0               |         1|
+|2     |actu2_axi_gpio_0_0         |         1|
+|3     |actu2_axi_uartlite_0_0     |         1|
+|4     |actu2_axi_uartlite_1_0     |         1|
+|5     |actu2_clk_wiz_1_0          |         1|
+|6     |actu2_mdm_1_0              |         1|
+|7     |actu2_microblaze_0_0       |         1|
+|8     |actu2_rst_clk_wiz_1_100M_0 |         1|
+|9     |actu2_dlmb_bram_if_cntlr_0 |         1|
+|10    |actu2_dlmb_v10_0           |         1|
+|11    |actu2_ilmb_bram_if_cntlr_0 |         1|
+|12    |actu2_ilmb_v10_0           |         1|
+|13    |actu2_lmb_bram_0           |         1|
++------+---------------------------+----------+
+
+Report Cell Usage: 
++------+-------------------------+------+
+|      |Cell                     |Count |
++------+-------------------------+------+
+|1     |actu2_axi_gpio_0         |     1|
+|2     |actu2_axi_uartlite_0     |     1|
+|3     |actu2_axi_uartlite_1     |     1|
+|4     |actu2_clk_wiz_1          |     1|
+|5     |actu2_dlmb_bram_if_cntlr |     1|
+|6     |actu2_dlmb_v10           |     1|
+|7     |actu2_ilmb_bram_if_cntlr |     1|
+|8     |actu2_ilmb_v10           |     1|
+|9     |actu2_lmb_bram           |     1|
+|10    |actu2_mdm_1              |     1|
+|11    |actu2_microblaze_0       |     1|
+|12    |actu2_rst_clk_wiz_1_100M |     1|
+|13    |actu2_xbar               |     1|
+|14    |IBUF                     |     3|
+|15    |OBUF                     |     4|
++------+-------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1487.094 ; gain = 528.055
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 9 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:10 ; elapsed = 00:00:14 . Memory (MB): peak = 1487.094 ; gain = 510.781
+Synthesis Optimization Complete : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1487.094 ; gain = 528.055
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 1499.109 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1503.043 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete, checksum: b0dccdba
+INFO: [Common 17-83] Releasing license: Synthesis
+66 Infos, 53 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1503.043 ; gain = 919.047
+INFO: [Common 17-1381] The checkpoint 'D:/Vivado/vi06292/actu2.runs/synth_1/actu2_wrapper.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file actu2_wrapper_utilization_synth.rpt -pb actu2_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Jun 29 13:57:48 2026...

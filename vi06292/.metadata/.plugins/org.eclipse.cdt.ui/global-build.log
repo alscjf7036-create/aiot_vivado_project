@@ -1,0 +1,28 @@
+Nothing to build in platform 'actu2_wrapper'
+
+16:12:19 **** Incremental Build of configuration Debug for project actu2my ****
+make all 
+'Building file: ../src/helloworld.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -ID:/Vivado/vi06292/actu2_wrapper/export/actu2_wrapper/sw/actu2_wrapper/standalone_microblaze_0/bspinclude/include -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+'Finished building: ../src/helloworld.c'
+' '
+'Building file: ../src/protocol.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/protocol.o" -ID:/Vivado/vi06292/actu2_wrapper/export/actu2_wrapper/sw/actu2_wrapper/standalone_microblaze_0/bspinclude/include -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/protocol.d" -MT"src/protocol.o" -o "src/protocol.o" "../src/protocol.c"
+'Finished building: ../src/protocol.c'
+' '
+'Building target: actu2my.elf'
+'Invoking: MicroBlaze gcc linker'
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -LD:/Vivado/vi06292/actu2_wrapper/export/actu2_wrapper/sw/actu2_wrapper/standalone_microblaze_0/bsplib/lib -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "actu2my.elf"  ./src/helloworld.o ./src/platform.o ./src/protocol.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: actu2my.elf'
+' '
+'Invoking: MicroBlaze Print Size'
+mb-size actu2my.elf  |tee "actu2my.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+   9416	    320	   3344	  13080	   3318	actu2my.elf
+'Finished building: actu2my.elf.size'
+' '
+16:12:20 **** Incremental Build of configuration Debug for project actu2my_system ****
+make all 
+Skipping SD card image generation. Reason: "The system project only has applications for microblaze processors."

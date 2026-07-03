@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="veilog_rtl" location="D:/veliog_project_num1_minceol/basys_RTL_ver_0702/veilog_rtl" platform="D:/veliog_project_num1_minceol/basys_RTL_ver_0702/basys_RTL_ver_wrapper/export/basys_RTL_ver_wrapper/basys_RTL_ver_wrapper.xpfm" platformUID="xilinx:basys3::0.0(custom)" systemProject="veilog_rtl_system" sysConfig="basys_RTL_ver_wrapper" runtime="cpp" cpu="standalone_microblaze_0" cpuInstance="microblaze_0" os="standalone" mssSignature="557bb8cb7e0b778c69cd94db95b3cfb9">
+  <configuration name="Debug" id="xilinx.gnu.mb.exe.debug.1440752975">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.mb.exe.release.404441986" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="hello_world"/>
+</sdkproject:SdkProject>

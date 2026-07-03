@@ -1,0 +1,65 @@
+timestamp=[2026-06-29 13:59:48], mode=WORKBENCH_START, duration=0:00:03.187, duration_ms=3187, data={}
+timestamp=[2026-06-29 13:59:48], mode=WORKBENCH_UI_INIT, duration=0:00:00.206, duration_ms=206, data={editors_count=0, platform_editors_count=0, projects_count=0, platform_projects_count=0, active_platform_editor=false, projects=}
+timestamp=[2026-06-29 13:59:49], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.250, duration_ms=250, data={}
+timestamp=[2026-06-29 14:00:08], mode=APP_CREATION, duration=0:00:02.639, duration_ms=2639, data={name=actu2my, project_type=sdk, os=standalone, processor=microblaze, runtime=cpp, platform=actu2_wrapper, application_type=application}
+timestamp=[2026-06-29 14:01:37], mode=PLATFORM_GENERATION, duration=0:00:02.858, duration_ms=2858, data={name=actu2_wrapper}
+timestamp=[2026-06-29 14:01:39], mode=BUILD, duration=0:00:00.785, duration_ms=785, data={name=actu2my, configuration=Debug, clean_build=false}
+timestamp=[2026-06-29 14:01:39], mode=BUILD, duration=0:00:00.107, duration_ms=107, data={name=actu2my_system, configuration=Debug, clean_build=false}
+timestamp=[2026-06-29 15:13:30], mode=WORKBENCH_START, duration=0:00:03.762, duration_ms=3762, data={}
+timestamp=[2026-06-29 15:13:30], mode=WORKBENCH_UI_INIT, duration=0:00:00.427, duration_ms=427, data={editors_count=5, platform_editors_count=2, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=RemoteSystemsTempFiles,actu2_wrapper,actu2my,actu2my_system}
+timestamp=[2026-06-29 15:13:31], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.220, duration_ms=220, data={}
+timestamp=[2026-06-29 15:23:39], mode=BUILD, duration=0:00:00.588, duration_ms=588, data={name=actu2my, configuration=Debug, clean_build=false}
+timestamp=[2026-06-29 15:23:39], mode=BUILD, duration=0:00:00.103, duration_ms=103, data={name=actu2my_system, configuration=Debug, clean_build=false}
+timestamp=[2026-06-29 15:47:12], mode=PLATFORM_GENERATION, duration=0:00:02.181, duration_ms=2181, data={name=actu2_wrapper}
+timestamp=[2026-06-29 15:47:12], mode=BUILD, duration=0:00:00.159, duration_ms=159, data={name=actu2my, configuration=Debug, clean_build=true}
+timestamp=[2026-06-29 15:47:12], mode=BUILD, duration=0:00:00.100, duration_ms=100, data={name=actu2my_system, configuration=Debug, clean_build=true}
+timestamp=[2026-06-29 15:47:16], mode=PLATFORM_GENERATION, duration=0:00:02.607, duration_ms=2607, data={name=actu2_wrapper}
+timestamp=[2026-06-29 15:47:17], mode=BUILD, duration=0:00:00.284, duration_ms=284, data={name=actu2my, configuration=Debug, clean_build=false}
+timestamp=[2026-06-29 15:47:51], mode=BUILD, duration=0:00:00.824, duration_ms=824, data={name=actu2my, configuration=Debug, clean_build=false}
+timestamp=[2026-06-29 15:47:51], mode=BUILD, duration=0:00:00.072, duration_ms=72, data={name=actu2my_system, configuration=Debug, clean_build=false}
+timestamp=[2026-06-29 15:52:28], mode=BUILD, duration=0:00:00.483, duration_ms=483, data={name=actu2my, configuration=Debug, clean_build=false}
+timestamp=[2026-06-29 15:52:32], mode=BUILD, duration=0:00:00.092, duration_ms=92, data={name=actu2my, configuration=Debug, clean_build=false}
+timestamp=[2026-06-29 15:52:32], mode=BUILD, duration=0:00:00.083, duration_ms=83, data={name=actu2my_system, configuration=Debug, clean_build=false}
+timestamp=[2026-06-29 15:52:35], mode=BUILD, duration=0:00:00.092, duration_ms=92, data={name=actu2my, configuration=Debug, clean_build=false}
+timestamp=[2026-06-29 15:52:36], mode=BUILD, duration=0:00:00.096, duration_ms=96, data={name=actu2my_system, configuration=Debug, clean_build=false}
+timestamp=[2026-06-29 15:56:13], mode=BUILD, duration=0:00:00.163, duration_ms=163, data={name=actu2my, configuration=Debug, clean_build=false}
+timestamp=[2026-06-29 15:56:57], mode=BUILD, duration=0:00:00.216, duration_ms=216, data={name=actu2my, configuration=Debug, clean_build=false}
+timestamp=[2026-06-29 15:57:18], mode=BUILD, duration=0:00:00.213, duration_ms=213, data={name=actu2my, configuration=Debug, clean_build=false}
+timestamp=[2026-06-29 15:57:30], mode=BUILD, duration=0:00:00.541, duration_ms=541, data={name=actu2my, configuration=Debug, clean_build=false}
+timestamp=[2026-06-29 15:57:37], mode=BUILD, duration=0:00:00.094, duration_ms=94, data={name=actu2my, configuration=Debug, clean_build=false}
+timestamp=[2026-06-29 15:57:37], mode=BUILD, duration=0:00:00.083, duration_ms=83, data={name=actu2my_system, configuration=Debug, clean_build=false}
+timestamp=[2026-06-29 16:00:23], mode=BUILD, duration=0:00:00.470, duration_ms=470, data={name=actu2my, configuration=Debug, clean_build=false}
+timestamp=[2026-06-29 16:12:20], mode=BUILD, duration=0:00:00.704, duration_ms=704, data={name=actu2my, configuration=Debug, clean_build=false}
+timestamp=[2026-06-29 16:12:20], mode=BUILD, duration=0:00:00.138, duration_ms=138, data={name=actu2my_system, configuration=Debug, clean_build=false}
+timestamp=[2026-06-30 09:23:07], mode=WORKBENCH_START, duration=0:00:05.130, duration_ms=5130, data={}
+timestamp=[2026-06-30 09:23:07], mode=WORKBENCH_UI_INIT, duration=0:00:00.352, duration_ms=352, data={editors_count=7, platform_editors_count=2, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=RemoteSystemsTempFiles,actu2_wrapper,actu2my,actu2my_system}
+timestamp=[2026-06-30 09:23:08], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.368, duration_ms=368, data={}
+timestamp=[2026-06-30 15:59:04], mode=WORKBENCH_START, duration=0:00:03.753, duration_ms=3753, data={}
+timestamp=[2026-06-30 15:59:04], mode=WORKBENCH_UI_INIT, duration=0:00:00.367, duration_ms=367, data={editors_count=7, platform_editors_count=2, projects_count=4, platform_projects_count=1, active_platform_editor=true, projects=RemoteSystemsTempFiles,actu2_wrapper,actu2my,actu2my_system}
+timestamp=[2026-06-30 15:59:05], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.672, duration_ms=672, data={}
+timestamp=[2026-06-30 16:12:22], mode=PLATFORM_GENERATION, duration=0:00:02.976, duration_ms=2976, data={name=actu2_wrapper}
+timestamp=[2026-06-30 16:12:24], mode=BUILD, duration=0:00:01.099, duration_ms=1099, data={name=actu2my, configuration=Debug, clean_build=false}
+timestamp=[2026-06-30 16:16:12], mode=BUILD, duration=0:00:00.088, duration_ms=88, data={name=actu2my, configuration=Debug, clean_build=false}
+timestamp=[2026-06-30 16:16:13], mode=BUILD, duration=0:00:00.094, duration_ms=94, data={name=actu2my_system, configuration=Debug, clean_build=false}
+timestamp=[2026-06-30 16:27:44], mode=PLATFORM_GENERATION, duration=0:00:03.512, duration_ms=3512, data={name=actu2_wrapper}
+timestamp=[2026-06-30 16:27:50], mode=BUILD, duration=0:00:00.974, duration_ms=974, data={name=actu2my, configuration=Debug, clean_build=false}
+timestamp=[2026-06-30 16:27:50], mode=BUILD, duration=0:00:00.092, duration_ms=92, data={name=actu2my_system, configuration=Debug, clean_build=false}
+timestamp=[2026-07-01 13:38:18], mode=WORKBENCH_START, duration=0:00:04.174, duration_ms=4174, data={}
+timestamp=[2026-07-01 13:38:19], mode=WORKBENCH_UI_INIT, duration=0:00:00.685, duration_ms=685, data={editors_count=10, platform_editors_count=3, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=RemoteSystemsTempFiles,actu2_wrapper,actu2my,actu2my_system}
+timestamp=[2026-07-01 13:38:20], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.772, duration_ms=772, data={}
+timestamp=[2026-07-01 13:39:53], mode=PLATFORM_GENERATION, duration=0:00:02.668, duration_ms=2668, data={name=actu2_wrapper}
+timestamp=[2026-07-01 13:39:54], mode=BUILD, duration=0:00:01.136, duration_ms=1136, data={name=actu2my, configuration=Debug, clean_build=false}
+timestamp=[2026-07-01 13:51:08], mode=PLATFORM_GENERATION, duration=0:00:03.482, duration_ms=3482, data={name=actu2_wrapper}
+timestamp=[2026-07-01 13:51:10], mode=BUILD, duration=0:00:01.233, duration_ms=1233, data={name=actu2my, configuration=Debug, clean_build=false}
+timestamp=[2026-07-01 13:57:07], mode=PLATFORM_GENERATION, duration=0:00:02.107, duration_ms=2107, data={name=actu2_wrapper}
+timestamp=[2026-07-01 13:57:08], mode=BUILD, duration=0:00:00.092, duration_ms=92, data={name=actu2my, configuration=Debug, clean_build=true}
+timestamp=[2026-07-01 13:57:08], mode=BUILD, duration=0:00:00.099, duration_ms=99, data={name=actu2my_system, configuration=Debug, clean_build=true}
+timestamp=[2026-07-01 13:58:15], mode=PLATFORM_GENERATION, duration=0:00:03.419, duration_ms=3419, data={name=actu2_wrapper}
+timestamp=[2026-07-01 13:58:16], mode=BUILD, duration=0:00:01.238, duration_ms=1238, data={name=actu2my, configuration=Debug, clean_build=false}
+timestamp=[2026-07-01 13:58:17], mode=BUILD, duration=0:00:00.113, duration_ms=113, data={name=actu2my_system, configuration=Debug, clean_build=false}
+timestamp=[2026-07-01 14:08:58], mode=PLATFORM_GENERATION, duration=0:00:02.100, duration_ms=2100, data={name=actu2_wrapper}
+timestamp=[2026-07-01 14:08:58], mode=BUILD, duration=0:00:00.091, duration_ms=91, data={name=actu2my, configuration=Debug, clean_build=true}
+timestamp=[2026-07-01 14:08:58], mode=BUILD, duration=0:00:00.088, duration_ms=88, data={name=actu2my_system, configuration=Debug, clean_build=true}
+timestamp=[2026-07-01 14:09:09], mode=PLATFORM_GENERATION, duration=0:00:02.756, duration_ms=2756, data={name=actu2_wrapper}
+timestamp=[2026-07-01 14:09:10], mode=BUILD, duration=0:00:01.240, duration_ms=1240, data={name=actu2my, configuration=Debug, clean_build=false}
+timestamp=[2026-07-01 14:09:10], mode=BUILD, duration=0:00:00.086, duration_ms=86, data={name=actu2my_system, configuration=Debug, clean_build=false}

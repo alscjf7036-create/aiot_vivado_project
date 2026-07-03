@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="veilog_rtl_system-bitFile" value="D:\veliog_project_num1_minceol\basys_RTL_ver_0702\veilog_rtl\_ide\bitstream\basys_RTL_ver_wrapper.bit"/>
+	<item key="veilog_rtl_system-bmmFile" value="D:\veliog_project_num1_minceol\basys_RTL_ver_0702\veilog_rtl\_ide\bitstream\basys_RTL_ver_wrapper.mmi"/>
+	<item key="veilog_rtl_system-target" value="Local"/>
+	<item key="veilog_rtl_system-device" value="Auto Detect"/>
+	<item key="veilog_rtl_system-partial_bit" value="false"/>
+	<item key="veilog_rtl_system-skip_rev_check" value="false"/>
+	<item key="programfpga.sdxproject" value="veilog_rtl_system"/>
+	<item key="veilog_rtl_system-microblaze_0-initElf" value="D:\veliog_project_num1_minceol\basys_RTL_ver_0702\veilog_rtl\Debug\veilog_rtl.elf"/>
+	<item key="devices_info_Local" value="{&quot;cables&quot;:[{&quot;name&quot;:&quot;Digilent Basys3 210183B79DAAA&quot;,&quot;indexContextMap&quot;:{&quot;2&quot;:&quot;jsn-Basys3-210183B79DAAA-0362d093-0&quot;}}]}"/>
+</section>

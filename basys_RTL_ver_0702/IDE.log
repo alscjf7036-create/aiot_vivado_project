@@ -1,0 +1,42 @@
+15:12:16 DEBUG : Logs will be stored at 'D:/veliog_project_num1_minceol/basys_RTL_ver_0702/IDE.log'.
+15:12:18 INFO  : Registering command handlers for Vitis TCF services
+15:12:18 INFO  : Launching XSCT server: xsct.bat -n  -interactive D:\veliog_project_num1_minceol\basys_RTL_ver_0702\temp_xsdb_launch_script.tcl
+15:12:19 INFO  : Platform repository initialization has completed.
+15:12:21 INFO  : XSCT server has started successfully.
+15:12:24 INFO  : Successfully done setting XSCT server connection channel  
+15:12:24 INFO  : plnx-install-location is set to ''
+15:12:24 INFO  : Successfully done query RDI_DATADIR 
+15:12:24 INFO  : Successfully done setting workspace for the tool. 
+15:13:21 INFO  : Result from executing command 'getProjects': basys_RTL_ver_wrapper
+15:13:21 INFO  : Result from executing command 'getPlatforms': xilinx_vck190_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_vck190_base_202220_1/xilinx_vck190_base_202220_1.xpfm;xilinx_vck190_base_dfx_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_vck190_base_dfx_202220_1/xilinx_vck190_base_dfx_202220_1.xpfm;xilinx_vmk180_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_vmk180_base_202220_1/xilinx_vmk180_base_202220_1.xpfm;xilinx_zcu102_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_zcu102_base_202220_1/xilinx_zcu102_base_202220_1.xpfm;xilinx_zcu102_base_dfx_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_zcu102_base_dfx_202220_1/xilinx_zcu102_base_dfx_202220_1.xpfm;xilinx_zcu104_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_zcu104_base_202220_1/xilinx_zcu104_base_202220_1.xpfm
+15:13:21 WARN  : An unexpected exception occurred in the module 'platform project logging'
+15:13:22 INFO  : Platform 'basys_RTL_ver_wrapper' is added to custom repositories.
+15:13:24 INFO  : Platform 'basys_RTL_ver_wrapper' is added to custom repositories.
+15:21:02 INFO  : Result from executing command 'getProjects': basys_RTL_ver_wrapper
+15:21:02 INFO  : Result from executing command 'getPlatforms': basys_RTL_ver_wrapper|D:/veliog_project_num1_minceol/basys_RTL_ver_0702/basys_RTL_ver_wrapper/export/basys_RTL_ver_wrapper/basys_RTL_ver_wrapper.xpfm;xilinx_vck190_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_vck190_base_202220_1/xilinx_vck190_base_202220_1.xpfm;xilinx_vck190_base_dfx_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_vck190_base_dfx_202220_1/xilinx_vck190_base_dfx_202220_1.xpfm;xilinx_vmk180_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_vmk180_base_202220_1/xilinx_vmk180_base_202220_1.xpfm;xilinx_zcu102_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_zcu102_base_202220_1/xilinx_zcu102_base_202220_1.xpfm;xilinx_zcu102_base_dfx_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_zcu102_base_dfx_202220_1/xilinx_zcu102_base_dfx_202220_1.xpfm;xilinx_zcu104_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_zcu104_base_202220_1/xilinx_zcu104_base_202220_1.xpfm
+15:21:03 INFO  : Checking for BSP changes to sync application flags for project 'veilog_rtl'...
+15:37:40 INFO  : Bit file 'D:/veliog_project_num1_minceol/basys_RTL_ver_0702/veilog_rtl/_ide/bitstream/download.bit' is generated.
+15:37:43 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+15:37:43 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B79DAAA" && level==0 && jtag_device_ctx=="jsn-Basys3-210183B79DAAA-0362d093-0"}' command is executed.
+15:37:44 INFO  : Device configured successfully with "D:/veliog_project_num1_minceol/basys_RTL_ver_0702/veilog_rtl/_ide/bitstream/download.bit"
+16:03:16 INFO  : Result from executing command 'removePlatformRepo': 
+16:03:22 INFO  : Result from executing command 'getProjects': basys_RTL_ver_wrapper
+16:03:22 INFO  : Result from executing command 'getPlatforms': xilinx_vck190_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_vck190_base_202220_1/xilinx_vck190_base_202220_1.xpfm;xilinx_vck190_base_dfx_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_vck190_base_dfx_202220_1/xilinx_vck190_base_dfx_202220_1.xpfm;xilinx_vmk180_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_vmk180_base_202220_1/xilinx_vmk180_base_202220_1.xpfm;xilinx_zcu102_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_zcu102_base_202220_1/xilinx_zcu102_base_202220_1.xpfm;xilinx_zcu102_base_dfx_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_zcu102_base_dfx_202220_1/xilinx_zcu102_base_dfx_202220_1.xpfm;xilinx_zcu104_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_zcu104_base_202220_1/xilinx_zcu104_base_202220_1.xpfm
+16:03:23 INFO  : Checking for BSP changes to sync application flags for project 'veilog_rtl'...
+16:03:44 INFO  : Bit file 'D:/veliog_project_num1_minceol/basys_RTL_ver_0702/veilog_rtl/_ide/bitstream/download.bit' is generated.
+16:03:44 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+16:03:44 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B79DAAA" && level==0 && jtag_device_ctx=="jsn-Basys3-210183B79DAAA-0362d093-0"}' command is executed.
+16:03:45 INFO  : Device configured successfully with "D:/veliog_project_num1_minceol/basys_RTL_ver_0702/veilog_rtl/_ide/bitstream/download.bit"
+11:39:35 DEBUG : Logs will be stored at 'D:/veliog_project_num1_minceol/basys_RTL_ver_0702/IDE.log'.
+11:39:35 INFO  : Launching XSCT server: xsct.bat -n  -interactive D:\veliog_project_num1_minceol\basys_RTL_ver_0702\temp_xsdb_launch_script.tcl
+11:39:38 INFO  : Registering command handlers for Vitis TCF services
+11:39:38 INFO  : Platform repository initialization has completed.
+11:39:38 INFO  : XSCT server has started successfully.
+11:39:42 INFO  : plnx-install-location is set to ''
+11:39:42 INFO  : Successfully done setting XSCT server connection channel  
+11:39:42 INFO  : Successfully done query RDI_DATADIR 
+11:39:42 INFO  : Successfully done setting workspace for the tool. 
+11:40:05 INFO  : Bit file 'D:/veliog_project_num1_minceol/basys_RTL_ver_0702/veilog_rtl/_ide/bitstream/download.bit' is generated.
+11:40:08 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+11:40:08 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B79DAAA" && level==0 && jtag_device_ctx=="jsn-Basys3-210183B79DAAA-0362d093-0"}' command is executed.
+11:40:09 INFO  : Device configured successfully with "D:/veliog_project_num1_minceol/basys_RTL_ver_0702/veilog_rtl/_ide/bitstream/download.bit"

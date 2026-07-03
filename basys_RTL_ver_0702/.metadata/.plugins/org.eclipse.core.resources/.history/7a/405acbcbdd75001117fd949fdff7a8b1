@@ -1,0 +1,14 @@
+// actuator.h — 인터페이스는 유지, 의미만 바뀜
+#ifndef ACTUATOR_H
+#define ACTUATOR_H
+#include "xgpio.h"
+
+// FSM 상태 (fsm_cover.v의 state_out과 동일)
+#define COVER_CLOSED   0x00
+#define COVER_OPENING  0x01
+#define COVER_OPEN     0x02
+#define COVER_CLOSING  0x03
+
+int  actuator_init(void);
+u8   actuator_get_state(void);   // FSM 상태 읽기 (하드웨어가 제어 중)
+#endif

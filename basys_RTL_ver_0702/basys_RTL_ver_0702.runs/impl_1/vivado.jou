@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Thu Jul  2 15:06:02 2026
+# Process ID: 23796
+# Current directory: D:/veliog_project_num1_minceol/basys_RTL_ver_0702/basys_RTL_ver_0702.runs/impl_1
+# Command line: vivado.exe -log basys_RTL_ver_wrapper.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source basys_RTL_ver_wrapper.tcl -notrace
+# Log file: D:/veliog_project_num1_minceol/basys_RTL_ver_0702/basys_RTL_ver_0702.runs/impl_1/basys_RTL_ver_wrapper.vdi
+# Journal file: D:/veliog_project_num1_minceol/basys_RTL_ver_0702/basys_RTL_ver_0702.runs/impl_1\vivado.jou
+# Running On: SmST14, OS: Windows, CPU Frequency: 2611 MHz, CPU Physical cores: 14, Host memory: 34116 MB
+#-----------------------------------------------------------
+source basys_RTL_ver_wrapper.tcl -notrace

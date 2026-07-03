@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Wed Jul  1 13:06:11 2026
+# Process ID: 9608
+# Current directory: D:/veliog_project_num1_minceol/basys_rainsensor_test_0630/actu2.runs/impl_1
+# Command line: vivado.exe -log actu2_wrapper.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source actu2_wrapper.tcl -notrace
+# Log file: D:/veliog_project_num1_minceol/basys_rainsensor_test_0630/actu2.runs/impl_1/actu2_wrapper.vdi
+# Journal file: D:/veliog_project_num1_minceol/basys_rainsensor_test_0630/actu2.runs/impl_1\vivado.jou
+# Running On: SmST14, OS: Windows, CPU Frequency: 2611 MHz, CPU Physical cores: 14, Host memory: 34116 MB
+#-----------------------------------------------------------
+source actu2_wrapper.tcl -notrace

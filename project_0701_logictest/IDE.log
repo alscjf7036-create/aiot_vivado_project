@@ -1,0 +1,33 @@
+11:41:27 DEBUG : Logs will be stored at 'D:/veliog_project_num1_minceol/project_0701_logictest/IDE.log'.
+11:41:29 INFO  : Launching XSCT server: xsct.bat -n  -interactive D:\veliog_project_num1_minceol\project_0701_logictest\temp_xsdb_launch_script.tcl
+11:41:29 INFO  : Registering command handlers for Vitis TCF services
+11:41:30 INFO  : Platform repository initialization has completed.
+11:41:31 INFO  : XSCT server has started successfully.
+11:41:31 INFO  : Successfully done setting XSCT server connection channel  
+11:41:31 INFO  : plnx-install-location is set to ''
+11:41:31 INFO  : Successfully done query RDI_DATADIR 
+11:41:31 INFO  : Successfully done setting workspace for the tool. 
+11:42:14 INFO  : Result from executing command 'getProjects': actu2_wrapper
+11:42:14 INFO  : Result from executing command 'getPlatforms': xilinx_vck190_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_vck190_base_202220_1/xilinx_vck190_base_202220_1.xpfm;xilinx_vck190_base_dfx_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_vck190_base_dfx_202220_1/xilinx_vck190_base_dfx_202220_1.xpfm;xilinx_vmk180_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_vmk180_base_202220_1/xilinx_vmk180_base_202220_1.xpfm;xilinx_zcu102_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_zcu102_base_202220_1/xilinx_zcu102_base_202220_1.xpfm;xilinx_zcu102_base_dfx_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_zcu102_base_dfx_202220_1/xilinx_zcu102_base_dfx_202220_1.xpfm;xilinx_zcu104_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_zcu104_base_202220_1/xilinx_zcu104_base_202220_1.xpfm
+11:42:15 WARN  : An unexpected exception occurred in the module 'platform project logging'
+11:42:16 INFO  : Platform 'actu2_wrapper' is added to custom repositories.
+11:42:17 INFO  : Platform 'actu2_wrapper' is added to custom repositories.
+12:07:21 INFO  : Result from executing command 'getProjects': actu2_wrapper
+12:07:21 INFO  : Result from executing command 'getPlatforms': actu2_wrapper|D:/veliog_project_num1_minceol/project_0701_logictest/actu2_wrapper/export/actu2_wrapper/actu2_wrapper.xpfm;xilinx_vck190_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_vck190_base_202220_1/xilinx_vck190_base_202220_1.xpfm;xilinx_vck190_base_dfx_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_vck190_base_dfx_202220_1/xilinx_vck190_base_dfx_202220_1.xpfm;xilinx_vmk180_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_vmk180_base_202220_1/xilinx_vmk180_base_202220_1.xpfm;xilinx_zcu102_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_zcu102_base_202220_1/xilinx_zcu102_base_202220_1.xpfm;xilinx_zcu102_base_dfx_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_zcu102_base_dfx_202220_1/xilinx_zcu102_base_dfx_202220_1.xpfm;xilinx_zcu104_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_zcu104_base_202220_1/xilinx_zcu104_base_202220_1.xpfm
+12:07:21 INFO  : Checking for BSP changes to sync application flags for project 'logic'...
+12:10:15 INFO  : Bit file 'D:/veliog_project_num1_minceol/project_0701_logictest/logic/_ide/bitstream/download.bit' is generated.
+12:10:17 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+12:10:18 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B79DAAA" && level==0 && jtag_device_ctx=="jsn-Basys3-210183B79DAAA-0362d093-0"}' command is executed.
+12:10:19 INFO  : Device configured successfully with "D:/veliog_project_num1_minceol/project_0701_logictest/logic/_ide/bitstream/download.bit"
+12:45:14 INFO  : Result from executing command 'removePlatformRepo': 
+12:45:35 INFO  : Result from executing command 'getProjects': actu2_wrapper
+12:45:35 INFO  : Result from executing command 'getPlatforms': xilinx_vck190_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_vck190_base_202220_1/xilinx_vck190_base_202220_1.xpfm;xilinx_vck190_base_dfx_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_vck190_base_dfx_202220_1/xilinx_vck190_base_dfx_202220_1.xpfm;xilinx_vmk180_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_vmk180_base_202220_1/xilinx_vmk180_base_202220_1.xpfm;xilinx_zcu102_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_zcu102_base_202220_1/xilinx_zcu102_base_202220_1.xpfm;xilinx_zcu102_base_dfx_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_zcu102_base_dfx_202220_1/xilinx_zcu102_base_dfx_202220_1.xpfm;xilinx_zcu104_base_202220_1|D:/VIVADO/Vitis/2022.2/base_platforms/xilinx_zcu104_base_202220_1/xilinx_zcu104_base_202220_1.xpfm
+15:14:36 DEBUG : Logs will be stored at 'D:/veliog_project_num1_minceol/project_0701_logictest/IDE.log'.
+15:14:37 INFO  : Launching XSCT server: xsct.bat -n  -interactive D:\veliog_project_num1_minceol\project_0701_logictest\temp_xsdb_launch_script.tcl
+15:14:39 INFO  : XSCT server has started successfully.
+15:14:39 INFO  : Successfully done setting XSCT server connection channel  
+15:14:39 INFO  : plnx-install-location is set to ''
+15:14:39 INFO  : Successfully done query RDI_DATADIR 
+15:14:39 INFO  : Successfully done setting workspace for the tool. 
+15:14:39 INFO  : Registering command handlers for Vitis TCF services
+15:14:39 INFO  : Platform repository initialization has completed.

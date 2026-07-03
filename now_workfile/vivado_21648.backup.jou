@@ -1,0 +1,46 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Tue Jun 30 14:54:44 2026
+# Process ID: 21648
+# Current directory: D:/_veilog/basys_rainsensor_test/basys_rainsensor_test
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent16436 D:\_veilog\basys_rainsensor_test\basys_rainsensor_test\actu2.xpr
+# Log file: D:/_veilog/basys_rainsensor_test/basys_rainsensor_test/vivado.log
+# Journal file: D:/_veilog/basys_rainsensor_test/basys_rainsensor_test\vivado.jou
+# Running On: SmST14, OS: Windows, CPU Frequency: 2611 MHz, CPU Physical cores: 14, Host memory: 34116 MB
+#-----------------------------------------------------------
+start_gui
+open_project D:/_veilog/basys_rainsensor_test/basys_rainsensor_test/actu2.xpr
+update_compile_order -fileset sources_1
+open_bd_design {D:/_veilog/basys_rainsensor_test/basys_rainsensor_test/actu2.srcs/sources_1/bd/actu2/actu2.bd}
+startgroup
+set_property -dict [list \
+  CONFIG.C_ALL_INPUTS_2 {1} \
+  CONFIG.C_GPIO2_WIDTH {1} \
+  CONFIG.C_IS_DUAL {1} \
+] [get_bd_cells axi_gpio_0]
+endgroup
+startgroup
+make_bd_intf_pins_external  [get_bd_intf_pins axi_gpio_0/GPIO2]
+endgroup
+set_property name gpio2 [get_bd_intf_ports GPIO2_0]
+startgroup
+endgroup
+set_property name gpio_led [get_bd_intf_ports gpio]
+set_property name gpio_rain [get_bd_intf_ports gpio2]
+validate_bd_design
+regenerate_bd_layout
+validate_bd_design -force
+make_wrapper -files [get_files D:/_veilog/basys_rainsensor_test/basys_rainsensor_test/actu2.srcs/sources_1/bd/actu2/actu2.bd] -top
+make_wrapper -files [get_files D:/_veilog/basys_rainsensor_test/basys_rainsensor_test/actu2.srcs/sources_1/bd/actu2/actu2.bd] -top
+reset_run synth_1
+reset_run actu2_axi_gpio_0_0_synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+write_hw_platform -fixed -include_bit -force -file D:/_veilog/basys_rainsensor_test/basys_rainsensor_test/actu2_wrapper.xsa
+write_hw_platform -fixed -include_bit -force -file D:/_veilog/basys_rainsensor_test/basys_rainsensor_test/actu2_wrapper.xsa
+reset_run impl_1 -prev_step 
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+write_hw_platform -fixed -include_bit -force -file D:/_veilog/basys_rainsensor_test/basys_rainsensor_test/actu2_wrapper.xsa

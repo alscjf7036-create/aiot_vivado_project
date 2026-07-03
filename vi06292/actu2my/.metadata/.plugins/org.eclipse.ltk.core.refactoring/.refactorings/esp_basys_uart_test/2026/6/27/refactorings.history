@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;esp_basys_uart_test/src/procotol.h&apos; to &apos;protocol.h&apos;" description="Rename resource &apos;procotol.h&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/procotol.h" name="protocol.h" stamp="1782788693350" updateReferences="true"/>
+</session>
