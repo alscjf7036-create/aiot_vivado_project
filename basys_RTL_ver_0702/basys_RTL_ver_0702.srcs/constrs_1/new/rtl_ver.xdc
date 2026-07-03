@@ -25,6 +25,13 @@ set_property -dict { PACKAGE_PIN B16  IOSTANDARD LVCMOS33 } [get_ports ain1_0] ;
 set_property -dict { PACKAGE_PIN A15  IOSTANDARD LVCMOS33 } [get_ports ain2_0] ;# JB7 = AIN2
 set_property -dict { PACKAGE_PIN A17  IOSTANDARD LVCMOS33 } [get_ports pwma_0] ;# JB8 = PWMA
 
+## ===== Pmod JC : 확장 =====
+set_property -dict { PACKAGE_PIN K17  IOSTANDARD LVCMOS33 PULLUP true } [get_ports float_in]  ;# JC1 플로트
+set_property -dict { PACKAGE_PIN M18  IOSTANDARD LVCMOS33 } [get_ports rain2_in]              ;# JC2 자작센서
+set_property -dict { PACKAGE_PIN N17  IOSTANDARD LVCMOS33 } [get_ports ledbar_out]            ;# JC3 LED바(릴레이)
+
+
 ## Configuration
 set_property CONFIG_VOLTAGE 3.3 [current_design]
 set_property CFGBVS VCCO [current_design]
+

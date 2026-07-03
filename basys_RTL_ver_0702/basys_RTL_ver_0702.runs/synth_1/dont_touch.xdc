@@ -54,4 +54,10 @@ set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==basys_RTL_v
 # IP: bd/basys_RTL_ver/ip/basys_RTL_ver_axi_gpio_1_0/basys_RTL_ver_axi_gpio_1_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==basys_RTL_ver_axi_gpio_1_0 || ORIG_REF_NAME==basys_RTL_ver_axi_gpio_1_0} -quiet] -quiet
 
+# IP: bd/basys_RTL_ver/ip/basys_RTL_ver_axi_gpio_2_0/basys_RTL_ver_axi_gpio_2_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==basys_RTL_ver_axi_gpio_2_0 || ORIG_REF_NAME==basys_RTL_ver_axi_gpio_2_0} -quiet] -quiet
+
+# IP: bd/basys_RTL_ver/ip/basys_RTL_ver_axi_gpio_3_0/basys_RTL_ver_axi_gpio_3_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==basys_RTL_ver_axi_gpio_3_0 || ORIG_REF_NAME==basys_RTL_ver_axi_gpio_3_0} -quiet] -quiet
+
 # XDC: d:/veliog_project_num1_minceol/basys_RTL_ver_0702/basys_RTL_ver_0702.gen/sources_1/bd/basys_RTL_ver/basys_RTL_ver_ooc.xdc

@@ -118,6 +118,12 @@ set_property used_in_implementation false [get_files -all d:/veliog_project_num1
 set_property used_in_implementation false [get_files -all d:/veliog_project_num1_minceol/basys_RTL_ver_0702/basys_RTL_ver_0702.gen/sources_1/bd/basys_RTL_ver/ip/basys_RTL_ver_axi_gpio_1_0/basys_RTL_ver_axi_gpio_1_0_board.xdc]
 set_property used_in_implementation false [get_files -all d:/veliog_project_num1_minceol/basys_RTL_ver_0702/basys_RTL_ver_0702.gen/sources_1/bd/basys_RTL_ver/ip/basys_RTL_ver_axi_gpio_1_0/basys_RTL_ver_axi_gpio_1_0_ooc.xdc]
 set_property used_in_implementation false [get_files -all d:/veliog_project_num1_minceol/basys_RTL_ver_0702/basys_RTL_ver_0702.gen/sources_1/bd/basys_RTL_ver/ip/basys_RTL_ver_axi_gpio_1_0/basys_RTL_ver_axi_gpio_1_0.xdc]
+set_property used_in_implementation false [get_files -all d:/veliog_project_num1_minceol/basys_RTL_ver_0702/basys_RTL_ver_0702.gen/sources_1/bd/basys_RTL_ver/ip/basys_RTL_ver_axi_gpio_2_0/basys_RTL_ver_axi_gpio_2_0_board.xdc]
+set_property used_in_implementation false [get_files -all d:/veliog_project_num1_minceol/basys_RTL_ver_0702/basys_RTL_ver_0702.gen/sources_1/bd/basys_RTL_ver/ip/basys_RTL_ver_axi_gpio_2_0/basys_RTL_ver_axi_gpio_2_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all d:/veliog_project_num1_minceol/basys_RTL_ver_0702/basys_RTL_ver_0702.gen/sources_1/bd/basys_RTL_ver/ip/basys_RTL_ver_axi_gpio_2_0/basys_RTL_ver_axi_gpio_2_0.xdc]
+set_property used_in_implementation false [get_files -all d:/veliog_project_num1_minceol/basys_RTL_ver_0702/basys_RTL_ver_0702.gen/sources_1/bd/basys_RTL_ver/ip/basys_RTL_ver_axi_gpio_3_0/basys_RTL_ver_axi_gpio_3_0_board.xdc]
+set_property used_in_implementation false [get_files -all d:/veliog_project_num1_minceol/basys_RTL_ver_0702/basys_RTL_ver_0702.gen/sources_1/bd/basys_RTL_ver/ip/basys_RTL_ver_axi_gpio_3_0/basys_RTL_ver_axi_gpio_3_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all d:/veliog_project_num1_minceol/basys_RTL_ver_0702/basys_RTL_ver_0702.gen/sources_1/bd/basys_RTL_ver/ip/basys_RTL_ver_axi_gpio_3_0/basys_RTL_ver_axi_gpio_3_0.xdc]
 set_property used_in_implementation false [get_files -all d:/veliog_project_num1_minceol/basys_RTL_ver_0702/basys_RTL_ver_0702.gen/sources_1/bd/basys_RTL_ver/basys_RTL_ver_ooc.xdc]
 set_property used_in_implementation false [get_files -all d:/veliog_project_num1_minceol/basys_RTL_ver_0702/basys_RTL_ver_0702.gen/sources_1/bd/basys_RTL_ver/ip/basys_RTL_ver_microblaze_0_0/data/mb_bootloop_le.elf]
 

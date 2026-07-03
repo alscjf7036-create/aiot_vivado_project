@@ -23,3 +23,9 @@ set_property src_info {type:XDC file:1 line:25 export:INPUT save:INPUT read:READ
 set_property -dict { PACKAGE_PIN A15  IOSTANDARD LVCMOS33 } [get_ports ain2_0] ;# JB7 = AIN2
 set_property src_info {type:XDC file:1 line:26 export:INPUT save:INPUT read:READ} [current_design]
 set_property -dict { PACKAGE_PIN A17  IOSTANDARD LVCMOS33 } [get_ports pwma_0] ;# JB8 = PWMA
+set_property src_info {type:XDC file:1 line:29 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN K17  IOSTANDARD LVCMOS33 PULLUP true } [get_ports float_in]  ;# JC1 플로트
+set_property src_info {type:XDC file:1 line:30 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN M18  IOSTANDARD LVCMOS33 } [get_ports rain2_in]              ;# JC2 자작센서
+set_property src_info {type:XDC file:1 line:31 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN N17  IOSTANDARD LVCMOS33 } [get_ports ledbar_out]            ;# JC3 LED바(릴레이)

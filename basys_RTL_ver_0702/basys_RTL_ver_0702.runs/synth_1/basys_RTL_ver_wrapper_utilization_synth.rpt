@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
-| Date         : Thu Jul  2 15:05:56 2026
+| Date         : Fri Jul  3 16:47:09 2026
 | Host         : SmST14 running 64-bit major release  (build 9200)
 | Command      : report_utilization -file basys_RTL_ver_wrapper_utilization_synth.rpt -pb basys_RTL_ver_wrapper_utilization_synth.pb
 | Design       : basys_RTL_ver_wrapper
@@ -92,7 +92,7 @@ Warning! LUT value is adjusted to account for LUT combining.
 +-----------------------------+------+-------+------------+-----------+-------+
 |          Site Type          | Used | Fixed | Prohibited | Available | Util% |
 +-----------------------------+------+-------+------------+-----------+-------+
-| Bonded IOB                  |   11 |     0 |          0 |       106 | 10.38 |
+| Bonded IOB                  |   14 |     0 |          0 |       106 | 13.21 |
 | Bonded IPADs                |    0 |     0 |          0 |        10 |  0.00 |
 | Bonded OPADs                |    0 |     0 |          0 |         4 |  0.00 |
 | PHY_CONTROL                 |    0 |     0 |          0 |         5 |  0.00 |
@@ -151,8 +151,8 @@ Warning! LUT value is adjusted to account for LUT combining.
 +----------+------+---------------------+
 | Ref Name | Used | Functional Category |
 +----------+------+---------------------+
-| OBUF     |    7 |                  IO |
-| IBUF     |    4 |                  IO |
+| OBUF     |    8 |                  IO |
+| IBUF     |    6 |                  IO |
 +----------+------+---------------------+
 
 
@@ -175,6 +175,8 @@ Warning! LUT value is adjusted to account for LUT combining.
 | basys_RTL_ver_clk_wiz_0_0          |    1 |
 | basys_RTL_ver_axi_uartlite_1_0     |    1 |
 | basys_RTL_ver_axi_uartlite_0_0     |    1 |
+| basys_RTL_ver_axi_gpio_3_0         |    1 |
+| basys_RTL_ver_axi_gpio_2_0         |    1 |
 | basys_RTL_ver_axi_gpio_1_0         |    1 |
 | basys_RTL_ver_axi_gpio_0_0         |    1 |
 +------------------------------------+------+
